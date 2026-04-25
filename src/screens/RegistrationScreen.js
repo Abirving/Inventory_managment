@@ -72,7 +72,7 @@ export default function RegistrationScreen() {
             label="Full name"
             value={fullName}
             onChangeText={setFullName}
-            placeholder="Alex Doe"
+            placeholder="Hailegebriel"
             autoCapitalize="words"
             error={touched ? nameError : ""}
           />
