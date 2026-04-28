@@ -6,7 +6,9 @@
     "orientation": "portrait",
     "platforms": ["ios", "android", "web"],
     "jsEngine": "hermes",
-    "assetBundlePatterns": ["**/*"]
+    "assetBundlePatterns": ["**/*"],
+    "userInterfaceStyle": 
+    "automatic"
   }
 }
 
